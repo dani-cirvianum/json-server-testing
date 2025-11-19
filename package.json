@@ -1,0 +1,25 @@
+{
+  "name": "json-server-testing",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "json-server-auth ./data/db2.json -r routes.json --port 3000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dani-cirvianum/json-server-testing.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/dani-cirvianum/json-server-testing/issues"
+  },
+  "homepage": "https://github.com/dani-cirvianum/json-server-testing#readme",
+  "description": "",
+  "dependencies": {
+    "json-server": "^0.17.1",
+    "json-server-auth": "^2.1.0"
+  }
+}

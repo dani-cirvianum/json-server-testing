@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "email": "test@user.com",
+      "password": "password123",
+      "id": 1
+    }
+  ],
+  "posts": [
+    {
+      "id": 1,
+      "title": "Primer Post",
+      "content": "Això és un post secret.",
+      "userId": 1
+    },
+    {
+      "id": 2,
+      "title": "Un altre Post",
+      "content": "Contingut que requereix iniciar sessió.",
+      "userId": 1
+    }
+  ],
+  "publicData": [
+    {
+      "id": 1,
+      "text": "Qualsevol pot veure això"
+    }
+  ]
+}
